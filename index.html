@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
 <title>ARCHIVE STUDIOS 506 | Curated for the Culture</title>
-<meta name="description" content="ARCHIVE STUDIOS 506 - Streetwear, Underground & Drip. Costa Rica.">
+<meta name="description" content="ARCHIVE STUDIOS 506 - Streetwear, Underground & Drip. Curated for the Culture. Costa Rica.">
 
 <style>
 :root {
@@ -19,7 +19,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  background:var(--black);
+  background:var(--black) url("images/fondo-textura-archive.jpeg") center top / cover fixed;
   color:var(--white);
   font-family:Arial,Helvetica,sans-serif;
 }
@@ -63,14 +63,28 @@ nav a:hover{color:#aaa}
 .hero{
   min-height:440px;
   display:grid;
-  grid-template-columns:50% 50%;
+  grid-template-columns:1fr 1fr;
   align-items:center;
   position:relative;
   overflow:hidden;
+  isolation:isolate;
   background:
-    linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.35) 42%,rgba(0,0,0,.88)),
-    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center 38%/cover;
+    linear-gradient(90deg,rgba(0,0,0,.10),rgba(0,0,0,.30) 48%,rgba(0,0,0,.72)),
+    url("images/fondo-textura-archive.jpeg") center 42%/cover;
   border-bottom:1px solid #444;
+}
+.hero-mascot{
+  grid-column:1;
+  align-self:end;
+  justify-self:center;
+  width:100%;
+  height:100%;
+  max-height:440px;
+  object-fit:cover;
+  object-position:22% center;
+  position:relative;
+  z-index:1;
+  filter:drop-shadow(0 8px 18px rgba(0,0,0,.55));
 }
 .hero-content{
   grid-column:2;
@@ -80,31 +94,28 @@ nav a:hover{color:#aaa}
   z-index:2;
 }
 .hero-logo{
+  display:block;
   width:100%;
-  max-width:540px;
-  max-height:180px;
+  max-width:560px;
+  max-height:205px;
   object-fit:contain;
-  margin:0 auto 15px;
-}
-.hero h1{
-  font-size:clamp(27px,4vw,48px);
-  font-weight:1000;
-  letter-spacing:-2px;
+  margin:0 auto 12px;
 }
 .hero p{
-  margin-top:15px;
+  margin-top:13px;
   font-size:12px;
   letter-spacing:2px;
+  line-height:1.6;
 }
 .hero .tagline{
-  margin-top:10px;
+  margin-top:7px;
   color:#ccc;
 }
 .btn{
   display:inline-block;
   border:1px solid white;
   padding:14px 28px;
-  margin-top:25px;
+  margin-top:23px;
   font-size:11px;
   font-weight:bold;
   letter-spacing:1px;
@@ -137,9 +148,7 @@ nav a:hover{color:#aaa}
 /* SECTIONS */
 .section{
   padding:45px 6%;
-  background:
-    linear-gradient(rgba(0,0,0,.91),rgba(0,0,0,.93)),
-    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center/cover fixed;
+  background:linear-gradient(rgba(0,0,0,.76),rgba(0,0,0,.82));
 }
 .heading{
   display:flex;
@@ -264,20 +273,35 @@ nav a:hover{color:#aaa}
   grid-template-columns:40% 60%;
   align-items:center;
   gap:30px;
-  background:
-    linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.93)),
-    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center/cover;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.84));
   border-top:1px solid #444;
   border-bottom:1px solid #444;
 }
-.about img{
+.about-logo{
   width:100%;
   max-height:220px;
   object-fit:contain;
 }
+.about-emblem{
+  position:absolute;
+  right:2.5%;
+  bottom:5%;
+  width:clamp(95px,14vw,185px);
+  height:auto;
+  max-height:85%;
+  object-fit:contain;
+  opacity:.23;
+  z-index:-1;
+  pointer-events:none;
+}
 .about-text{
   padding:20px 30px;
   border-left:1px solid #777;
+  position:relative;
+  z-index:1;
 }
 .about-text h2{
   font-size:29px;
@@ -304,14 +328,20 @@ nav a:hover{color:#aaa}
   color:#aaa;
   margin:15px 0 25px;
 }
-.whatsapp{
+.whatsapp,.whatsapp-save{
   display:inline-block;
   padding:16px 28px;
+  margin:6px;
   background:white;
   color:black;
   font-size:11px;
   font-weight:bold;
   letter-spacing:1px;
+}
+.whatsapp-save{
+  background:transparent;
+  color:white;
+  border:1px solid white;
 }
 
 /* FOOTER */
@@ -421,25 +451,38 @@ footer{
   nav.open{display:flex}
 
   .hero{
-    min-height:540px;
+    min-height:590px;
     display:flex;
-    align-items:end;
-    background-position:35% center;
-    background-size:cover;
+    flex-direction:column;
+    justify-content:flex-end;
+    background-position:center;
   }
   .hero:after{
     content:"";
     position:absolute;
     inset:0;
-    background:linear-gradient(0deg,rgba(0,0,0,.98),transparent 85%);
+    z-index:0;
+    background:linear-gradient(0deg,rgba(0,0,0,.96),rgba(0,0,0,.12) 88%);
+  }
+  .hero-mascot{
+    position:absolute;
+    left:-4%;
+    bottom:0;
+    width:66%;
+    height:72%;
+    object-fit:cover;
+    object-position:18% center;
+    z-index:1;
   }
   .hero-content{
-    width:100%;
-    padding:30px 15px 40px;
+    width:57%;
+    align-self:flex-end;
+    padding:28px 14px 42px 4px;
+    z-index:2;
   }
-  .hero-logo{max-height:115px}
-  .hero h1{font-size:34px}
-  .hero p{font-size:10px}
+  .hero-logo{max-height:115px;margin-bottom:8px}
+  .hero p{font-size:9px;letter-spacing:1.2px}
+  .btn{padding:12px 16px;font-size:10px;margin-top:17px}
 
   .benefits{grid-template-columns:repeat(2,1fr)}
   .benefit{padding:14px 5px}
@@ -462,7 +505,8 @@ footer{
     padding:45px 7%;
     gap:15px;
   }
-  .about img{max-height:150px;width:75%;margin:auto}
+  .about-logo{max-height:150px;width:75%;margin:auto}
+  .about-emblem{right:3%;bottom:3%;width:100px;opacity:.16}
   .about-text{
     border-left:0;
     border-top:1px solid #555;
@@ -487,7 +531,7 @@ footer{
 <header>
   <a href="#inicio">
     <img class="logo"
-      src="images/portada%20ARCHIVE%20STUDIOS.jpeg"
+      src="images/archive-studios-logo.jpeg"
       alt="ARCHIVE STUDIOS">
   </a>
 
@@ -502,13 +546,18 @@ footer{
 </header>
 
 <section class="hero" id="inicio">
+  <img class="hero-mascot"
+    src="images/archie-mascota.jpeg"
+    alt="Archie, mascota de ARCHIVE STUDIOS">
+
   <div class="hero-content">
     <img class="hero-logo"
-      src="images/portada%20ARCHIVE%20STUDIOS.jpeg"
-      alt="ARCHIVE STUDIOS">
-    <h1>ARCHIVE STUDIOS</h1>
+      src="images/archive-studios-logo.jpeg"
+      alt="Logo ARCHIVE STUDIOS">
+
     <p>STREETWEAR • UNDERGROUND • DRIP</p>
     <p class="tagline">CURATED FOR THE CULTURE.</p>
+
     <a href="#catalogo" class="btn">VER CATÁLOGO →</a>
   </div>
 </section>
@@ -548,18 +597,29 @@ footer{
 </section>
 
 <section class="about" id="about">
-  <img src="images/ARCHIVE%20STUDIOS%20mascota.jpeg" alt="Archie, mascota de ARCHIVE STUDIOS">
+  <img class="about-logo"
+    src="images/archive-studios-logo.jpeg"
+    alt="Logo ARCHIVE STUDIOS">
+
+  <img class="about-emblem"
+    src="images/emblema-a-archive.jpeg"
+    alt=""
+    aria-hidden="true">
+
   <div class="about-text">
     <h2>SOBRE NOSOTROS</h2>
+
     <p>
       ARCHIVE STUDIOS 506 es una marca de streetwear costarricense
       que fusiona el estilo urbano, la cultura y la exclusividad
       en cada prenda.
     </p>
+
     <p>
       Diseños premium, ediciones limitadas y una identidad
       auténtica para quienes viven el drip de verdad.
     </p>
+
     <strong>CURATED FOR THE CULTURE.</strong>
   </div>
 </section>
@@ -567,10 +627,19 @@ footer{
 <section class="contact" id="contacto">
   <h2>MAKE IT YOURS.</h2>
   <p>Encontrá tu próxima pieza. Contactanos.</p>
+
   <a class="whatsapp"
-     href="https://wa.me/50662364204"
-     target="_blank" rel="noopener">
+     href="https://wa.me/50670212901"
+     target="_blank"
+     rel="noopener">
     CONTACTAR POR WHATSAPP
+  </a>
+
+  <a class="whatsapp-save"
+     href="https://wa.me/qr/OK5EMYLKQAJIN1"
+     target="_blank"
+     rel="noopener">
+    AÑADIR A CONTACTOS
   </a>
 </section>
 
@@ -584,6 +653,7 @@ footer{
 <div class="modal" id="modal" onclick="outside(event)">
   <div class="modal-box">
     <button class="close" onclick="closeModal()">×</button>
+
     <img id="modalImage" src="" alt="Producto">
 
     <div class="modal-info">
@@ -608,7 +678,7 @@ footer{
 </div>
 
 <script>
-const WHATSAPP="50662364204";
+const WHATSAPP="50670212901";
 
 /* PRODUCTOS DE EJEMPLO: EDITABLES */
 const products=[
@@ -715,11 +785,16 @@ function render(){
 
 function filter(category,button){
   currentFilter=category;
+
   document.querySelectorAll(".filters button")
     .forEach(b=>b.classList.remove("active"));
+
   if(button) button.classList.add("active");
+
   render();
-  document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+
+  document.getElementById("catalogo")
+    .scrollIntoView({behavior:"smooth"});
 }
 
 function openProduct(id){
@@ -741,10 +816,14 @@ function openProduct(id){
     p.colors.map(x=>`<option>${x}</option>`).join("");
 
   const order=document.getElementById("order");
-  order.textContent=p.available?"PEDIR POR WHATSAPP":"CONSULTAR DISPONIBILIDAD";
+
+  order.textContent=p.available
+    ?"PEDIR POR WHATSAPP"
+    :"CONSULTAR DISPONIBILIDAD";
 
   order.onclick=function(e){
     e.preventDefault();
+
     const size=document.getElementById("size").value;
     const color=document.getElementById("color").value;
 
@@ -783,6 +862,7 @@ function outside(e){
 function toggleMenu(){
   document.getElementById("nav").classList.toggle("open");
 }
+
 function closeMenu(){
   document.getElementById("nav").classList.remove("open");
 }
