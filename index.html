@@ -4,18 +4,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#080808">
 <title>ARCHIVE STUDIOS 506 | Curated for the Culture</title>
-<meta name="description" content="ARCHIVE STUDIOS 506. Streetwear, underground and drip. Costa Rica.">
+<meta name="description" content="ARCHIVE STUDIOS 506 - Streetwear, Underground & Drip. Costa Rica.">
 
 <style>
 :root {
   --black:#080808;
   --dark:#111;
-  --panel:#171717;
   --white:#f5f5f5;
-  --gray:#999;
-  --line:#333;
+  --gray:#aaa;
+  --line:#383838;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -23,740 +22,552 @@ body{
   background:var(--black);
   color:var(--white);
   font-family:Arial,Helvetica,sans-serif;
-  overflow-x:hidden;
 }
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer}
-img{display:block;max-width:100%}
-
-/* TEXTURE */
-.texture{
-  background-image:
-    linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.88)),
-    url("images/textura.jpg");
-  background-size:cover;
-  background-position:center;
-}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
 
 /* HEADER */
 header{
-  height:78px;
-  padding:0 7%;
+  height:75px;
+  padding:0 6%;
   display:flex;
   justify-content:space-between;
   align-items:center;
-  background:rgba(5,5,5,.97);
-  border-bottom:1px solid #333;
+  background:#080808;
+  border-bottom:1px solid #444;
   position:sticky;
   top:0;
   z-index:100;
 }
-.brand-logo{
-  width:155px;
-  max-height:62px;
+.logo{
+  width:145px;
+  height:60px;
   object-fit:contain;
 }
-.brand-text{
-  font-size:24px;
-  font-weight:1000;
-  letter-spacing:-2px;
-}
-.brand-text span{
-  display:block;
-  text-align:center;
-  font-size:9px;
-  letter-spacing:6px;
-  margin-top:3px;
-}
-nav{
-  display:flex;
-  align-items:center;
-  gap:35px;
-}
+nav{display:flex;gap:35px}
 nav a{
   font-size:11px;
   font-weight:bold;
-  letter-spacing:1.5px;
-  transition:.2s;
+  letter-spacing:1px;
 }
-nav a:hover{color:#999}
-.header-icons{
-  display:flex;
-  gap:20px;
-  align-items:center;
-}
-.header-icons button{
+nav a:hover{color:#aaa}
+.menu{
+  display:none;
   background:none;
-  border:0;
   color:white;
-  font-size:23px;
+  border:0;
+  font-size:27px;
 }
-.menu-button{display:none}
 
 /* HERO */
 .hero{
-  min-height:410px;
-  position:relative;
+  min-height:440px;
   display:grid;
-  grid-template-columns:42% 58%;
+  grid-template-columns:50% 50%;
   align-items:center;
+  position:relative;
   overflow:hidden;
   background:
-    linear-gradient(90deg,rgba(0,0,0,.1),rgba(0,0,0,.35)),
-    url("images/archie-banner.jpg") center 42%/cover,
-    #111;
+    linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.35) 42%,rgba(0,0,0,.88)),
+    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center 38%/cover;
   border-bottom:1px solid #444;
 }
-.hero::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(90deg,transparent 20%,rgba(0,0,0,.1) 45%,rgba(0,0,0,.65) 100%);
-}
-.hero-space{min-height:350px}
 .hero-content{
+  grid-column:2;
+  text-align:center;
+  padding:35px 7%;
   position:relative;
   z-index:2;
-  padding:45px 7% 45px 0;
-  text-align:center;
 }
 .hero-logo{
-  width:min(100%,570px);
-  max-height:175px;
+  width:100%;
+  max-width:540px;
+  max-height:180px;
   object-fit:contain;
-  margin:0 auto 20px;
+  margin:0 auto 15px;
 }
 .hero h1{
-  font-size:clamp(30px,4vw,52px);
+  font-size:clamp(27px,4vw,48px);
   font-weight:1000;
   letter-spacing:-2px;
-  line-height:.95;
 }
-.hero h1 span{display:block}
-.hero-subtitle{
-  margin-top:22px;
+.hero p{
+  margin-top:15px;
   font-size:12px;
   letter-spacing:2px;
 }
-.hero-tagline{
+.hero .tagline{
   margin-top:10px;
-  font-size:12px;
-  letter-spacing:2px;
-  color:#bbb;
+  color:#ccc;
 }
-.primary-button{
+.btn{
   display:inline-block;
   border:1px solid white;
   padding:14px 28px;
-  margin-top:26px;
+  margin-top:25px;
   font-size:11px;
   font-weight:bold;
-  letter-spacing:1.5px;
-  transition:.25s;
-  background:rgba(0,0,0,.35);
+  letter-spacing:1px;
+  transition:.2s;
 }
-.primary-button:hover{
-  color:black;
-  background:white;
-}
+.btn:hover{background:white;color:black}
 
 /* BENEFITS */
 .benefits{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  border-bottom:1px solid #444;
   background:#0b0b0b;
+  border-bottom:1px solid #444;
 }
 .benefit{
-  min-height:75px;
   display:flex;
-  justify-content:center;
   align-items:center;
-  gap:13px;
-  padding:15px 10px;
+  justify-content:center;
+  gap:12px;
+  padding:20px 8px;
   border-right:1px solid #333;
 }
 .benefit:last-child{border:0}
-.benefit-icon{font-size:25px}
-.benefit p{
+.benefit span{font-size:25px}
+.benefit strong{
   font-size:10px;
-  font-weight:bold;
   line-height:1.5;
-  letter-spacing:.6px;
 }
 
 /* SECTIONS */
 .section{
-  padding:55px 6%;
-  background-color:#0b0b0b;
-  background-image:
-    linear-gradient(rgba(0,0,0,.86),rgba(0,0,0,.91)),
-    url("images/textura.jpg");
-  background-size:cover;
+  padding:45px 6%;
+  background:
+    linear-gradient(rgba(0,0,0,.91),rgba(0,0,0,.93)),
+    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center/cover fixed;
 }
-.section-title{
+.heading{
   display:flex;
   align-items:center;
   gap:20px;
-  margin-bottom:28px;
+  margin-bottom:25px;
 }
-.section-title h2{
-  font-size:clamp(23px,3vw,32px);
-  font-weight:1000;
+.heading h2{
+  font-size:27px;
   font-style:italic;
-  white-space:nowrap;
+  font-weight:1000;
 }
-.section-title::after{
+.heading:after{
   content:"";
   height:1px;
-  background:#777;
   flex:1;
+  background:#666;
 }
 
 /* CATEGORIES */
 .categories{
   display:grid;
   grid-template-columns:repeat(5,1fr);
-  gap:15px;
+  gap:14px;
 }
 .category{
+  height:140px;
   position:relative;
-  aspect-ratio:1/1;
-  overflow:hidden;
+  background:#1a1a1a;
   border:1px solid #444;
-  background:#191919;
+  overflow:hidden;
+  display:flex;
+  align-items:end;
+  justify-content:center;
+  padding:15px 5px;
   cursor:pointer;
 }
-.category img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  filter:grayscale(100%);
-  transition:.4s;
-}
-.category:hover img{transform:scale(1.07)}
-.category::after{
+.category:before{
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(transparent 35%,rgba(0,0,0,.9));
+  background:linear-gradient(transparent,rgba(0,0,0,.95));
 }
-.category h3{
-  position:absolute;
-  bottom:16px;
-  left:5px;
-  right:5px;
+.category strong{
+  position:relative;
   z-index:2;
-  text-align:center;
-  font-size:clamp(11px,1.4vw,17px);
-  font-weight:1000;
+  font-size:15px;
   font-style:italic;
-  text-shadow:0 2px 5px black;
 }
+.category:hover{border-color:white}
 
 /* PRODUCTS */
-.product-grid{
+.filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:22px;
+}
+.filters button{
+  padding:10px 14px;
+  color:white;
+  background:transparent;
+  border:1px solid #444;
+  font-size:10px;
+}
+.filters button.active,
+.filters button:hover{
+  background:white;
+  color:black;
+}
+.products{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:20px;
+  gap:17px;
 }
-.product-card{
-  background:#0d0d0d;
+.product{
+  background:#111;
+  border:1px solid #292929;
   cursor:pointer;
+  transition:.2s;
   min-width:0;
-  border:1px solid #222;
-  transition:.25s;
 }
-.product-card:hover{
-  border-color:#777;
+.product:hover{
+  border-color:#888;
   transform:translateY(-3px);
 }
-.product-photo{
-  position:relative;
+.product-image{
+  width:100%;
   aspect-ratio:3/4;
   background:#222;
   overflow:hidden;
 }
-.product-photo img{
+.product-image img{
   width:100%;
   height:100%;
   object-fit:cover;
-  transition:.4s;
 }
-.product-card:hover .product-photo img{transform:scale(1.04)}
-.product-tag{
-  position:absolute;
-  top:10px;
-  left:10px;
-  background:white;
-  color:black;
-  font-size:9px;
-  font-weight:bold;
-  padding:7px 9px;
-  z-index:2;
-}
-.product-info{padding:13px}
+.product-info{padding:12px}
 .product-info h3{
   font-size:12px;
+  min-height:32px;
   line-height:1.5;
-  min-height:35px;
 }
 .product-bottom{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  gap:5px;
   margin-top:10px;
 }
-.product-price{
-  font-size:17px;
-  font-weight:900;
-}
-.cart-button{
+.price{font-size:16px;font-weight:900}
+.view{
+  padding:7px 10px;
   background:transparent;
   color:white;
   border:1px solid white;
-  padding:8px 11px;
-  font-size:15px;
-}
-.cart-button:hover{background:white;color:black}
-.empty-products{
-  grid-column:1/-1;
-  padding:35px;
-  color:#aaa;
-  text-align:center;
-  border:1px solid #333;
 }
 
 /* ABOUT */
 .about{
-  padding:65px 7%;
+  padding:60px 7%;
   display:grid;
-  grid-template-columns:38% 62%;
+  grid-template-columns:40% 60%;
   align-items:center;
-  gap:40px;
+  gap:30px;
+  background:
+    linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.93)),
+    url("images/ARCHIVE%20STUDIOS%20mascota.jpeg") center/cover;
   border-top:1px solid #444;
   border-bottom:1px solid #444;
-  background:
-    linear-gradient(rgba(0,0,0,.83),rgba(0,0,0,.9)),
-    url("images/textura.jpg") center/cover;
 }
-.about-logo{
+.about img{
   width:100%;
-  max-height:230px;
+  max-height:220px;
   object-fit:contain;
 }
-.about-content{
+.about-text{
+  padding:20px 30px;
   border-left:1px solid #777;
-  padding:15px 0 15px 35px;
 }
-.about-content h2{
-  font-size:30px;
-  font-weight:1000;
+.about-text h2{
+  font-size:29px;
   font-style:italic;
-  margin-bottom:18px;
+  margin-bottom:20px;
 }
-.about-content p{
+.about-text p{
+  color:#ccc;
   font-size:13px;
   line-height:1.9;
-  color:#ccc;
-  max-width:650px;
+  margin-bottom:12px;
 }
 
 /* CONTACT */
 .contact{
   text-align:center;
-  padding:75px 20px;
+  padding:70px 20px;
 }
 .contact h2{
-  font-size:clamp(34px,5vw,55px);
+  font-size:clamp(32px,5vw,52px);
   font-weight:1000;
 }
 .contact p{
   color:#aaa;
   margin:15px 0 25px;
-  font-size:13px;
 }
-.whatsapp-button{
+.whatsapp{
   display:inline-block;
   padding:16px 28px;
-  color:black;
   background:white;
-  font-weight:bold;
+  color:black;
   font-size:11px;
-  letter-spacing:1.5px;
+  font-weight:bold;
+  letter-spacing:1px;
 }
-.whatsapp-button:hover{background:#ccc}
 
 /* FOOTER */
 footer{
-  padding:30px 7%;
-  background:#050505;
+  padding:30px 6%;
   border-top:1px solid #333;
   display:flex;
   justify-content:space-between;
   flex-wrap:wrap;
-  gap:20px;
+  gap:15px;
   color:#888;
   font-size:10px;
   letter-spacing:1px;
 }
 
-/* PRODUCT MODAL */
+/* MODAL */
 .modal{
+  display:none;
   position:fixed;
   inset:0;
-  background:rgba(0,0,0,.92);
+  background:rgba(0,0,0,.94);
   z-index:200;
-  display:none;
   align-items:center;
   justify-content:center;
   padding:20px;
-  overflow-y:auto;
+  overflow:auto;
 }
 .modal.open{display:flex}
 .modal-box{
-  background:#141414;
-  width:min(850px,100%);
+  position:relative;
+  background:#151515;
+  border:1px solid #555;
+  padding:25px;
+  width:min(800px,100%);
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:28px;
-  padding:25px;
-  position:relative;
-  border:1px solid #444;
+  gap:25px;
 }
-.modal-image{
+.modal-box>img{
   width:100%;
   aspect-ratio:4/5;
   object-fit:cover;
   background:#222;
 }
-.modal-details{padding:15px 5px}
-.modal-details small{
-  color:#aaa;
-  letter-spacing:2px;
+.close{
+  position:absolute;
+  right:12px;
+  top:8px;
+  border:0;
+  background:none;
+  color:white;
+  font-size:30px;
 }
-.modal-details h2{
-  font-size:24px;
-  margin:15px 0;
-}
-.modal-details .price{
-  font-size:24px;
-  font-weight:900;
-}
-.modal-details p{
+.modal-info{padding:20px 5px}
+.modal-info h2{margin:15px 0}
+.modal-info p{
   color:#aaa;
   font-size:13px;
   line-height:1.7;
   margin:15px 0;
 }
-.modal-details label{
+.modal-info label{
   display:block;
-  margin:17px 0 7px;
   font-size:11px;
-  letter-spacing:1px;
+  margin:15px 0 7px;
 }
-.modal-details select{
+.modal-info select{
   width:100%;
-  padding:13px;
+  padding:12px;
   background:#222;
-  border:1px solid #555;
   color:white;
+  border:1px solid #555;
 }
-.modal-order{
+.order{
   display:block;
   text-align:center;
-  margin-top:22px;
-  padding:16px;
+  padding:15px;
+  margin-top:20px;
   background:white;
   color:black;
   font-weight:bold;
   font-size:11px;
-  letter-spacing:1px;
-}
-.close-modal{
-  position:absolute;
-  top:8px;
-  right:13px;
-  border:0;
-  background:none;
-  color:white;
-  font-size:30px;
-  z-index:3;
 }
 
 /* MOBILE */
-@media(max-width:900px){
-  .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  nav{gap:18px}
-  .hero{min-height:360px}
+@media(max-width:800px){
+  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .categories{grid-template-columns:repeat(2,1fr)}
+  .category:last-child{display:none}
 }
-@media(max-width:650px){
-  header{height:68px;padding:0 5%}
-  .brand-logo{width:125px;max-height:52px}
-  .brand-text{font-size:20px}
-  .menu-button{
-    display:block;
-    border:0;
-    color:white;
-    background:none;
-    font-size:27px;
-  }
+@media(max-width:600px){
+  header{height:65px;padding:0 5%}
+  .logo{width:120px;height:52px}
+  .menu{display:block}
   nav{
     display:none;
     position:absolute;
-    top:68px;
+    top:65px;
     left:0;
     width:100%;
-    background:#090909;
+    background:#080808;
     border-bottom:1px solid #444;
-    padding:24px 7%;
+    padding:25px;
     flex-direction:column;
-    align-items:flex-start;
     gap:23px;
   }
   nav.open{display:flex}
-  .header-icons{display:none}
 
   .hero{
-    min-height:510px;
+    min-height:540px;
     display:flex;
-    align-items:flex-end;
+    align-items:end;
     background-position:35% center;
     background-size:cover;
   }
-  .hero::before{
-    background:linear-gradient(0deg,rgba(0,0,0,.96),rgba(0,0,0,.1) 75%);
+  .hero:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,rgba(0,0,0,.98),transparent 85%);
   }
-  .hero-space{display:none}
   .hero-content{
     width:100%;
-    padding:30px 15px 38px;
-    text-align:center;
+    padding:30px 15px 40px;
   }
-  .hero-logo{
-    width:90%;
-    max-height:115px;
-    margin-bottom:10px;
-  }
-  .hero h1{font-size:37px}
-  .hero-subtitle{font-size:10px;letter-spacing:1.5px}
-  .hero-tagline{font-size:10px}
-  .primary-button{margin-top:20px;padding:13px 22px}
+  .hero-logo{max-height:115px}
+  .hero h1{font-size:34px}
+  .hero p{font-size:10px}
 
-  .benefits{
-    grid-template-columns:repeat(2,1fr);
-  }
-  .benefit{
-    min-height:68px;
-    border-bottom:1px solid #333;
-  }
+  .benefits{grid-template-columns:repeat(2,1fr)}
+  .benefit{padding:14px 5px}
   .benefit:nth-child(2){border-right:0}
-  .benefit:nth-child(3),.benefit:nth-child(4){border-bottom:0}
+  .benefit:nth-child(3){border-top:1px solid #333}
+  .benefit:nth-child(4){border-top:1px solid #333;border-right:0}
 
-  .section{padding:38px 5%}
-  .section-title{margin-bottom:20px;gap:10px}
-  .section-title h2{font-size:22px}
-  .categories{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-  .category:last-child{display:none}
-  .category h3{font-size:14px}
-
-  .product-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-  }
-  .product-info{padding:10px}
-  .product-info h3{font-size:11px;min-height:34px}
-  .product-price{font-size:15px}
-  .cart-button{padding:7px 9px}
+  .section{padding:35px 5%;background-attachment:scroll}
+  .heading h2{font-size:22px}
+  .categories{gap:10px}
+  .category{height:125px}
+  .products{gap:11px}
+  .product-info{padding:9px}
+  .product-info h3{font-size:11px}
+  .price{font-size:14px}
 
   .about{
     grid-template-columns:1fr;
-    gap:22px;
-    padding:45px 7%;
     text-align:center;
+    padding:45px 7%;
+    gap:15px;
   }
-  .about-logo{
-    width:75%;
-    max-height:155px;
-    margin:auto;
-  }
-  .about-content{
+  .about img{max-height:150px;width:75%;margin:auto}
+  .about-text{
     border-left:0;
-    border-top:1px solid #666;
+    border-top:1px solid #555;
     padding:25px 0 0;
   }
-  .about-content h2{font-size:27px}
-  .about-content p{font-size:12px}
-
-  .contact{padding:60px 20px}
-  footer{
-    flex-direction:column;
-    align-items:center;
-    text-align:center;
-  }
+  .about-text h2{font-size:26px}
+  footer{flex-direction:column;text-align:center;align-items:center}
   .modal-box{
     grid-template-columns:1fr;
-    gap:10px;
-    padding:18px;
     max-width:430px;
+    padding:18px;
+    gap:10px;
   }
-  .modal-image{max-height:320px}
-  .modal-details{padding:10px 3px}
+  .modal-box>img{max-height:300px}
+  .modal-info{padding:10px 2px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
 <header>
-  <a href="#inicio" aria-label="Inicio ARCHIVE STUDIOS">
-    <img class="brand-logo" src="images/logo.png"
-         alt="ARCHIVE STUDIOS"
-         onerror="this.style.display='none';document.getElementById('brandText').style.display='block'">
-    <div class="brand-text" id="brandText" style="display:none">
-      ARCHIVE<span>STUDIOS ⁵⁰⁶</span>
-    </div>
+  <a href="#inicio">
+    <img class="logo"
+      src="images/Portada%20ARCHIVE%20STUDIOS.jpeg"
+      alt="ARCHIVE STUDIOS">
   </a>
 
-  <button class="menu-button" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+  <button class="menu" onclick="toggleMenu()">☰</button>
 
-  <nav id="navigation">
+  <nav id="nav">
     <a href="#inicio" onclick="closeMenu()">INICIO</a>
     <a href="#catalogo" onclick="closeMenu()">CATÁLOGO</a>
     <a href="#about" onclick="closeMenu()">SOBRE NOSOTROS</a>
     <a href="#contacto" onclick="closeMenu()">CONTACTO</a>
   </nav>
-
-  <div class="header-icons">
-    <button onclick="document.getElementById('buscar').focus()" aria-label="Buscar">⌕</button>
-    <button onclick="document.getElementById('catalogo').scrollIntoView()" aria-label="Ver catálogo">♧</button>
-  </div>
 </header>
 
-<!-- HERO -->
 <section class="hero" id="inicio">
-  <div class="hero-space"></div>
   <div class="hero-content">
-    <img class="hero-logo" src="images/logo.png" alt="ARCHIVE STUDIOS">
+    <img class="hero-logo"
+      src="images/Portada%20ARCHIVE%20STUDIOS.jpeg"
+      alt="ARCHIVE STUDIOS">
     <h1>ARCHIVE STUDIOS</h1>
-    <div class="hero-subtitle">STREETWEAR • UNDERGROUND • DRIP</div>
-    <div class="hero-tagline">CURATED FOR THE CULTURE.</div>
-    <a class="primary-button" href="#catalogo">VER CATÁLOGO →</a>
+    <p>STREETWEAR • UNDERGROUND • DRIP</p>
+    <p class="tagline">CURATED FOR THE CULTURE.</p>
+    <a href="#catalogo" class="btn">VER CATÁLOGO →</a>
   </div>
 </section>
 
-<!-- BENEFITS -->
 <section class="benefits">
-  <div class="benefit">
-    <span class="benefit-icon">♧</span>
-    <p>ENVÍOS A TODO<br>COSTA RICA</p>
-  </div>
-  <div class="benefit">
-    <span class="benefit-icon">▣</span>
-    <p>COMPRA FÁCIL<br>POR WHATSAPP</p>
-  </div>
-  <div class="benefit">
-    <span class="benefit-icon">✧</span>
-    <p>CALIDAD<br>PREMIUM</p>
-  </div>
-  <div class="benefit">
-    <span class="benefit-icon">☏</span>
-    <p>ATENCIÓN<br>PERSONALIZADA</p>
-  </div>
+  <div class="benefit"><span>♧</span><strong>ENVÍOS A TODO<br>COSTA RICA</strong></div>
+  <div class="benefit"><span>▣</span><strong>COMPRA FÁCIL<br>POR WHATSAPP</strong></div>
+  <div class="benefit"><span>✧</span><strong>CALIDAD PREMIUM<br>EN CADA PIEZA</strong></div>
+  <div class="benefit"><span>☏</span><strong>ATENCIÓN<br>PERSONALIZADA</strong></div>
 </section>
 
-<!-- CATEGORIES -->
 <section class="section">
-  <div class="section-title">
-    <h2>CATEGORÍAS</h2>
-  </div>
+  <div class="heading"><h2>CATEGORÍAS</h2></div>
 
   <div class="categories">
-    <div class="category" onclick="filterCategory('T-shirts')">
-      <img src="images/categories/tshirts.jpg" alt="T-shirts">
-      <h3>T-SHIRTS</h3>
-    </div>
-    <div class="category" onclick="filterCategory('Hoodies')">
-      <img src="images/categories/hoodies.jpg" alt="Hoodies">
-      <h3>HOODIES</h3>
-    </div>
-    <div class="category" onclick="filterCategory('Shorts')">
-      <img src="images/categories/shorts.jpg" alt="Shorts">
-      <h3>SHORTS</h3>
-    </div>
-    <div class="category" onclick="filterCategory('Cargos')">
-      <img src="images/categories/cargos.jpg" alt="Cargos">
-      <h3>CARGOS</h3>
-    </div>
-    <div class="category" onclick="filterCategory('Accessories')">
-      <img src="images/categories/accessories.jpg" alt="Accesorios">
-      <h3>ACCESORIOS</h3>
-    </div>
+    <div class="category" onclick="filter('T-shirts')"><strong>T-SHIRTS</strong></div>
+    <div class="category" onclick="filter('Hoodies')"><strong>HOODIES</strong></div>
+    <div class="category" onclick="filter('Pants')"><strong>PANTS</strong></div>
+    <div class="category" onclick="filter('Caps')"><strong>CAPS</strong></div>
+    <div class="category" onclick="filter('Accessories')"><strong>ACCESORIOS</strong></div>
   </div>
 </section>
 
-<!-- CATALOG -->
 <section class="section" id="catalogo">
-  <div class="section-title">
-    <h2>NUEVOS LANZAMIENTOS</h2>
+  <div class="heading"><h2>NUEVOS LANZAMIENTOS</h2></div>
+
+  <div class="filters">
+    <button class="active" onclick="filter('All',this)">TODOS</button>
+    <button onclick="filter('T-shirts',this)">T-SHIRTS</button>
+    <button onclick="filter('Hoodies',this)">HOODIES</button>
+    <button onclick="filter('Pants',this)">PANTS</button>
+    <button onclick="filter('Caps',this)">CAPS</button>
+    <button onclick="filter('Accessories',this)">ACCESORIOS</button>
   </div>
 
-  <input
-    type="search"
-    id="buscar"
-    placeholder="Buscar prendas..."
-    style="width:100%;padding:14px;background:#171717;color:white;border:1px solid #444;margin-bottom:20px"
-    oninput="renderProducts()"
-  >
-
-  <div class="filters" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px">
-    <button class="filter active" onclick="filterCategory('All',this)">TODOS</button>
-    <button class="filter" onclick="filterCategory('T-shirts',this)">T-SHIRTS</button>
-    <button class="filter" onclick="filterCategory('Hoodies',this)">HOODIES</button>
-    <button class="filter" onclick="filterCategory('Shorts',this)">SHORTS</button>
-    <button class="filter" onclick="filterCategory('Cargos',this)">CARGOS</button>
-    <button class="filter" onclick="filterCategory('Accessories',this)">ACCESORIOS</button>
-  </div>
-
-  <style>
-    .filter{
-      background:transparent;color:#ddd;border:1px solid #444;
-      padding:10px 14px;font-size:10px;letter-spacing:1px
-    }
-    .filter.active,.filter:hover{background:white;color:black}
-  </style>
-
-  <div class="product-grid" id="productGrid"></div>
+  <div class="products" id="products"></div>
 </section>
 
-<!-- ABOUT -->
 <section class="about" id="about">
-  <img class="about-logo" src="images/logo.png" alt="ARCHIVE STUDIOS">
-  <div class="about-content">
+  <img src="images/Portada%20ARCHIVE%20STUDIOS.jpeg" alt="ARCHIVE STUDIOS">
+  <div class="about-text">
     <h2>SOBRE NOSOTROS</h2>
     <p>
       ARCHIVE STUDIOS 506 es una marca de streetwear costarricense
-      que fusiona el estilo urbano, la cultura y la exclusividad en
-      cada prenda.
+      que fusiona el estilo urbano, la cultura y la exclusividad
+      en cada prenda.
     </p>
     <p>
-      Diseños seleccionados, estética underground y una identidad
+      Diseños premium, ediciones limitadas y una identidad
       auténtica para quienes viven el drip de verdad.
     </p>
-    <p><strong>CURATED FOR THE CULTURE.</strong></p>
+    <strong>CURATED FOR THE CULTURE.</strong>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contacto">
   <h2>MAKE IT YOURS.</h2>
-  <p>¿Encontraste tu próxima pieza? Hablemos.</p>
-  <a class="whatsapp-button"
+  <p>Encontrá tu próxima pieza. Contactanos.</p>
+  <a class="whatsapp"
      href="https://wa.me/50662364204"
      target="_blank" rel="noopener">
     CONTACTAR POR WHATSAPP
@@ -767,59 +578,49 @@ footer{
   <span>ARCHIVE STUDIOS ⁵⁰⁶</span>
   <span>CURATED FOR THE CULTURE.</span>
   <span>COSTA RICA 🇨🇷</span>
-  <span>© ARCHIVE STUDIOS. TODOS LOS DERECHOS RESERVADOS.</span>
+  <span>© ARCHIVE STUDIOS</span>
 </footer>
 
-<!-- PRODUCT DETAIL -->
-<div class="modal" id="productModal" onclick="closeOutside(event)">
+<div class="modal" id="modal" onclick="outside(event)">
   <div class="modal-box">
-    <button class="close-modal" onclick="closeModal()">×</button>
-    <img class="modal-image" id="modalImage" src="" alt="Producto">
-    <div class="modal-details">
+    <button class="close" onclick="closeModal()">×</button>
+    <img id="modalImage" src="" alt="Producto">
+
+    <div class="modal-info">
       <small id="modalCategory"></small>
       <h2 id="modalName"></h2>
       <div class="price" id="modalPrice"></div>
       <p id="modalDescription"></p>
 
-      <label for="modalSize">SELECCIONAR TALLA</label>
-      <select id="modalSize">
+      <label for="size">TALLA</label>
+      <select id="size">
         <option value="">Seleccionar talla</option>
       </select>
 
-      <label for="modalColor">SELECCIONAR COLOR</label>
-      <select id="modalColor">
+      <label for="color">COLOR</label>
+      <select id="color">
         <option value="">Seleccionar color</option>
       </select>
 
-      <a href="#" class="modal-order" id="orderLink">
-        PEDIR POR WHATSAPP
-      </a>
+      <a class="order" href="#" id="order">PEDIR POR WHATSAPP</a>
     </div>
   </div>
 </div>
 
 <script>
-/*
-  CATÁLOGO DE PRODUCTOS
+const WHATSAPP="50662364204";
 
-  Para agregar prendas, copia un objeto y cambia:
-  nombre, categoría, precio, fotografía, descripción,
-  tallas, colores y disponibilidad.
-*/
-
-const WHATSAPP = "50662364204";
-
-const products = [
+/* PRODUCTOS DE EJEMPLO: EDITABLES */
+const products=[
   {
     id:1,
     name:"HELLSTAR GUTS & GLORY",
     category:"T-shirts",
     price:17000,
     image:"images/products/guts-glory.jpg",
-    description:"Una pieza streetwear con estética underground. Curated for the culture.",
+    description:"Streetwear underground. Curated for the culture.",
     sizes:["S","M","L","XL"],
     colors:["Negro"],
-    tag:"FEATURED",
     available:true
   },
   {
@@ -828,10 +629,9 @@ const products = [
     category:"T-shirts",
     price:18500,
     image:"images/products/circle-logo.jpg",
-    description:"Diseño gráfico streetwear. Una pieza para destacar.",
+    description:"Una pieza streetwear para destacar.",
     sizes:["S","M","L","XL"],
     colors:["Negro","Blanco"],
-    tag:"DROP",
     available:true
   },
   {
@@ -840,10 +640,9 @@ const products = [
     category:"T-shirts",
     price:15000,
     image:"images/products/money.jpg",
-    description:"Streetwear underground.",
+    description:"Estética underground.",
     sizes:["S","M","L","XL"],
     colors:["Negro"],
-    tag:"",
     available:true
   },
   {
@@ -855,141 +654,112 @@ const products = [
     description:"Hoodie de estilo urbano.",
     sizes:["S","M","L","XL"],
     colors:["Negro"],
-    tag:"COMING SOON",
     available:false
   },
   {
     id:5,
-    name:"ARCHIVE SHORTS",
-    category:"Shorts",
-    price:18000,
-    image:"images/products/shorts.jpg",
-    description:"Streetwear essential.",
-    sizes:["S","M","L","XL"],
-    colors:["Negro"],
-    tag:"COMING SOON",
-    available:false
-  },
-  {
-    id:6,
     name:"ARCHIVE CARGO",
-    category:"Cargos",
+    category:"Pants",
     price:27000,
     image:"images/products/cargo.jpg",
     description:"Underground utility style.",
     sizes:["S","M","L","XL"],
     colors:["Negro"],
-    tag:"COMING SOON",
+    available:false
+  },
+  {
+    id:6,
+    name:"ARCHIVE CAP",
+    category:"Caps",
+    price:12000,
+    image:"images/products/cap.jpg",
+    description:"Accesorio de ARCHIVE STUDIOS.",
+    sizes:["Única"],
+    colors:["Negro"],
     available:false
   }
 ];
 
-let currentCategory = "All";
-let selectedProduct = null;
+let currentFilter="All";
 
-function money(price){
-  return "₡" + Number(price).toLocaleString("es-CR");
+function money(n){
+  return "₡"+Number(n).toLocaleString("es-CR");
 }
 
-function renderProducts(){
-  const grid=document.getElementById("productGrid");
-  const query=document.getElementById("buscar").value.toLowerCase();
+function render(){
+  const area=document.getElementById("products");
+  const list=products.filter(p=>
+    currentFilter==="All" || p.category===currentFilter
+  );
 
-  const filtered=products.filter(p=>{
-    const categoryOK=currentCategory==="All" || p.category===currentCategory;
-    const searchOK=p.name.toLowerCase().includes(query);
-    return categoryOK && searchOK;
-  });
-
-  if(!filtered.length){
-    grid.innerHTML='<div class="empty-products">No hay productos en esta categoría todavía.</div>';
+  if(!list.length){
+    area.innerHTML="<p>No hay productos en esta categoría todavía.</p>";
     return;
   }
 
-  grid.innerHTML=filtered.map(p=>`
-    <article class="product-card" onclick="openProduct(${p.id})">
-      <div class="product-photo">
-        ${p.tag?`<span class="product-tag">${p.tag}</span>`:""}
-        <img
-          src="${p.image}"
-          alt="${p.name}"
-          loading="lazy"
-          onerror="this.style.opacity='.12'"
-        >
+  area.innerHTML=list.map(p=>`
+    <article class="product" onclick="openProduct(${p.id})">
+      <div class="product-image">
+        <img src="${p.image}" alt="${p.name}" loading="lazy">
       </div>
       <div class="product-info">
         <h3>${p.name}</h3>
         <div class="product-bottom">
-          <span class="product-price">${money(p.price)}</span>
-          <button class="cart-button" aria-label="Ver producto">↗</button>
+          <span class="price">${money(p.price)}</span>
+          <button class="view" aria-label="Ver producto">↗</button>
         </div>
       </div>
     </article>
   `).join("");
 }
 
-function filterCategory(category,button){
-  currentCategory=category;
-
-  document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+function filter(category,button){
+  currentFilter=category;
+  document.querySelectorAll(".filters button")
+    .forEach(b=>b.classList.remove("active"));
   if(button) button.classList.add("active");
-  else{
-    const matching=[...document.querySelectorAll(".filter")]
-      .find(b=>b.textContent.trim().toLowerCase()===category.toLowerCase());
-    if(matching) matching.classList.add("active");
-  }
-
-  renderProducts();
+  render();
   document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
 }
 
 function openProduct(id){
-  const p=products.find(item=>item.id===id);
-  if(!p) return;
-
-  selectedProduct=p;
+  const p=products.find(x=>x.id===id);
+  if(!p)return;
 
   document.getElementById("modalImage").src=p.image;
   document.getElementById("modalName").textContent=p.name;
-  document.getElementById("modalPrice").textContent=money(p.price);
   document.getElementById("modalCategory").textContent=p.category.toUpperCase();
+  document.getElementById("modalPrice").textContent=money(p.price);
   document.getElementById("modalDescription").textContent=p.description;
 
-  const size=document.getElementById("modalSize");
-  const color=document.getElementById("modalColor");
+  document.getElementById("size").innerHTML=
+    '<option value="">Seleccionar talla</option>'+
+    p.sizes.map(x=>`<option>${x}</option>`).join("");
 
-  size.innerHTML='<option value="">Seleccionar talla</option>'+
-    p.sizes.map(s=>`<option value="${s}">${s}</option>`).join("");
+  document.getElementById("color").innerHTML=
+    '<option value="">Seleccionar color</option>'+
+    p.colors.map(x=>`<option>${x}</option>`).join("");
 
-  color.innerHTML='<option value="">Seleccionar color</option>'+
-    p.colors.map(c=>`<option value="${c}">${c}</option>`).join("");
+  const order=document.getElementById("order");
+  order.textContent=p.available?"PEDIR POR WHATSAPP":"CONSULTAR DISPONIBILIDAD";
 
-  const link=document.getElementById("orderLink");
-
-  if(!p.available){
-    link.textContent="CONSULTAR DISPONIBILIDAD";
-  }else{
-    link.textContent="PEDIR POR WHATSAPP";
-  }
-
-  link.onclick=function(e){
+  order.onclick=function(e){
     e.preventDefault();
+    const size=document.getElementById("size").value;
+    const color=document.getElementById("color").value;
 
-    const selectedSize=size.value;
-    const selectedColor=color.value;
-
-    if(!selectedSize || !selectedColor){
-      alert("Por favor seleccioná una talla y un color.");
+    if(!size||!color){
+      alert("Seleccioná una talla y un color.");
       return;
     }
 
     const message=
-      `Hola ARCHIVE STUDIOS 🦍 Quiero consultar por esta prenda:\n\n`+
-      `Producto: ${p.name}\n`+
-      `Talla: ${selectedSize}\n`+
-      `Color: ${selectedColor}\n`+
-      `Precio: ${money(p.price)}\n\n`+
-      `¿Está disponible?`;
+      "Hola ARCHIVE STUDIOS 🦍 Quiero consultar por esta prenda:\n\n"+
+      "Producto: "+p.name+"\n"+
+      "Talla: "+size+"\n"+
+      "Color: "+color+"\n"+
+      "Precio: "+money(p.price)+"\n"+
+      "¿Está disponible?";
 
     window.open(
       "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message),
@@ -997,28 +767,27 @@ function openProduct(id){
     );
   };
 
-  document.getElementById("productModal").classList.add("open");
+  document.getElementById("modal").classList.add("open");
   document.body.style.overflow="hidden";
 }
 
 function closeModal(){
-  document.getElementById("productModal").classList.remove("open");
+  document.getElementById("modal").classList.remove("open");
   document.body.style.overflow="";
 }
 
-function closeOutside(event){
-  if(event.target.id==="productModal") closeModal();
+function outside(e){
+  if(e.target.id==="modal")closeModal();
 }
 
 function toggleMenu(){
-  document.getElementById("navigation").classList.toggle("open");
+  document.getElementById("nav").classList.toggle("open");
 }
-
 function closeMenu(){
-  document.getElementById("navigation").classList.remove("open");
+  document.getElementById("nav").classList.remove("open");
 }
 
-renderProducts();
+render();
 </script>
 </body>
 </html>
